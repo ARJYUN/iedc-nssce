@@ -103,16 +103,7 @@
 
         yipObserver.observe(yipSection);
 
-        // Add hover effects to cards
-        document.querySelectorAll('.event-card, .team-card, .project-card, .intern-card').forEach(card => {
-            card.addEventListener('mouseenter', () => {
-                card.style.transform = 'translateY(-10px) scale(1.02)';
-            });
-            
-            card.addEventListener('mouseleave', () => {
-                card.style.transform = 'translateY(0) scale(1)';
-            });
-        });
+        // Add hover effects to cards handled by CSS
 
         // Parallax effect for hero section
         window.addEventListener('scroll', () => {
@@ -171,11 +162,7 @@
             typeWriter(heroTitle, originalText, 50);
         }, 1000);
 
-        // Add floating animation to achievement cards
-        document.querySelectorAll('.achievement-card').forEach((card, index) => {
-            card.style.animationDelay = `${index * 0.2}s`;
-            card.style.animation = 'float 6s ease-in-out infinite';
-        });
+        // Achievement cards animation removed (only hover effect in CSS now)
 
         // Newsletter subscription (mock functionality)
         function subscribeNewsletter() {
